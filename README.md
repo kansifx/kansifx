@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m currently working on [Nama proyek utama kamu, misal: a custom Roblox game engine or a high-performance C++ utility]<br>I’m looking to collaborate on Open-source Luau libraries or creative JavaScript web projects.<br>I’m looking for help with Optimizing memory management in C++ and advanced asynchronous patterns in JS.<br>I’m currently learning Backend architecture and advanced system design.<br>Ask me about Luau scripting for Roblox, game physics, or competitive programming in C++.<br>Fun fact I enjoy the challenge of squeezing every bit of performance out of a script, whether it's for a game or a web app.
+<br>I’m looking to collaborate on Open-source Luau libraries or creative JavaScript web projects.<br>I’m looking for help with Optimizing memory management in C++ and advanced asynchronous patterns in JS.<br>I’m currently learning Backend architecture and advanced system design.<br>Ask me about Luau scripting for Roblox, game physics, or competitive programming in C++.<br>Fun fact I enjoy the challenge of squeezing every bit of performance out of a script, whether it's for a game or a web app.
 
 
 # 💻 Tech Stack:
